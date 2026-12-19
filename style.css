@@ -48,7 +48,7 @@ nav{
 
 .nav-links{
   display:flex;
-  gap:42px;
+  gap:32px;
 }
 
 .nav-links a{
@@ -248,11 +248,11 @@ nav{
   font-family:monospace;
 }
 
-.cyan{ color:#06b6d4; }
-.green{ color:#22c55e; }
-.blue{ color:#3b82f6; }
-.red{ color:#ef4444; }
-.yellow{ color:#facc15; }
+.cyan{color:#06b6d4;}
+.green{color:#22c55e;}
+.blue{color:#3b82f6;}
+.red{color:#ef4444;}
+.yellow{color:#facc15;}
 
 
 /* =========================================
@@ -417,7 +417,6 @@ nav{
   font-size:30px;
   font-weight:600;
   line-height:1.25;
-
   margin:0;
   min-height:0;
 }
@@ -551,6 +550,43 @@ nav{
   color:#cbd5e1;
   line-height:1.9;
   font-size:17px;
+}
+
+
+/* =========================================
+   CERTIFICATIONS
+========================================= */
+
+.certifications-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:40px;
+  max-width:800px;
+  margin:0 auto;
+  align-items:center;
+  justify-items:center;
+}
+
+.certification-card{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  transition:0.4s ease;
+}
+
+.certification-card img{
+  display:block;
+  width:100%;
+  max-width:280px;
+  height:auto;
+  object-fit:contain;
+  transition:0.4s ease;
+}
+
+.certification-card:hover img{
+  transform:translateY(-8px) scale(1.04);
 }
 
 
@@ -784,6 +820,19 @@ footer{
 /* =========================================
    RESPONSIVE - MOBILE
 ========================================= */
+
+@media (max-width:600px){
+
+  .certifications-grid{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .certification-card img{
+    max-width:240px;
+  }
+
+}
 
 @media (max-width:480px){
 
