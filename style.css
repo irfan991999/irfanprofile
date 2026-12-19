@@ -1,4 +1,6 @@
 
+/* GLOBAL */
+
 *{
   margin:0;
   padding:0;
@@ -235,7 +237,7 @@ nav{
 .red{ color:#ef4444; }
 .yellow{ color:#facc15; }
 
-/* BLUR */
+/* BACKGROUND BLUR */
 
 .blur{
   position:fixed;
@@ -356,7 +358,9 @@ nav{
   box-shadow:0 0 40px rgba(56,189,248,0.15);
 }
 
-.skill-card i{
+/* SKILL ICONS */
+
+.skill-card svg{
   width:34px;
   height:34px;
   color:#38bdf8;
@@ -370,11 +374,12 @@ nav{
   margin-bottom:42px;
   line-height:1.25;
   font-weight:600;
+  min-height:2.5em;
 }
 
 .skill-card ul{
   list-style:none;
-  margin-top:auto;
+  margin-top:0;
 }
 
 .skill-card li{
@@ -529,10 +534,13 @@ nav{
   box-shadow:0 0 30px rgba(56,189,248,0.15);
 }
 
-.contact-card i{
+/* CONTACT ICONS */
+
+.contact-card svg{
   width:23px;
   height:23px;
   color:#38bdf8;
+  flex-shrink:0;
 }
 
 .contact-card span{
