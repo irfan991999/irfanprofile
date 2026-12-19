@@ -11,18 +11,19 @@ window.addEventListener('scroll', ()=>{
     document.documentElement.clientHeight;
 
   const scrollPercent =
-    (scrollTop / height) * 100;
+    height > 0 ? (scrollTop / height) * 100 : 0;
 
   document.getElementById('progress-bar')
     .style.width = scrollPercent + '%';
 
 });
 
+
 // PARTICLES
 
 const particles = document.getElementById('particles');
 
-for(let i=0; i<60; i++){
+for(let i = 0; i < 60; i++){
 
   const particle = document.createElement('div');
 
@@ -41,6 +42,7 @@ for(let i=0; i<60; i++){
 
 }
 
+
 // REVEAL ANIMATION
 
 const revealItems = document.querySelectorAll(
@@ -57,6 +59,8 @@ const observer = new IntersectionObserver((entries)=>{
 
       entry.target.style.transform =
         "translateY(0px)";
+
+      observer.unobserve(entry.target);
 
     }
 
@@ -80,6 +84,15 @@ revealItems.forEach((el)=>{
 
 });
 
-// ICONS
 
-lucide.createIcons();
+// LUCIDE ICONS
+
+if (window.lucide) {
+
+  lucide.createIcons();
+
+} else {
+
+  console.error('Lucide library failed to load.');
+
+}
